@@ -9,3 +9,5 @@ Tech Moss will never stop learning and developing. We want to devote all our bra
 Our software is developed, customized and tested carefully before being launched. We always listen and consider all valuable comments from any sides.
 If you are interested in our project, do not hesitate to contact us:
 [Homepage](https://techmoss.net/) - [Facebook](https://www.facebook.com/techmoss.net) - [LinkedIn](https://www.linkedin.com/company/techmoss)
+Thank you for your interest and spending time with us.
+Go together, go far!
